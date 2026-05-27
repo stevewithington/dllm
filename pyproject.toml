@@ -12,12 +12,12 @@ description = "dLLM: Simple Diffusion Language Modeling"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-    "transformers==4.57.0",
+    "transformers==5.0.0rc3",
     "accelerate==1.11.0",
     "deepspeed==0.18.0",
     "peft==0.17.1",
     "datasets==4.2.0",
-    "sentencepiece==0.2.0",
+    "sentencepiece==0.2.1",
     "torchmetrics",
     "tyro",
     "wandb",
